@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+data/
+features/
+embeddings/
+results/
+logs/
+models/
+third_party/
+*.h5
+*.npy
+*.npz
+*.pt
+*.part
