@@ -2,7 +2,7 @@
 
 Code for the manuscript
 
-> **StrataPool: reusable tissue supervision for label-efficient readouts of pathology foundation models** (in preparation)
+> **StrataPool: tissue-structured representations for label-efficient learning with pathology foundation models** (in preparation)
 
 StrataPool turns the tile embeddings of a frozen pathology foundation model into a patient-level prediction when only a few patients carry the endpoint label. A tissue classifier, trained once per organ on public region annotations, assigns every tile to a tissue stratum. The strata fix how tiles are aggregated, and the endpoint labels are used only to fit the feature weights of a Bayesian linear ridge readout. The foundation model is never fine-tuned, fitting needs no validation split and no GPU, and every prediction is an exact sum of tile and tissue-compartment contributions.
 
