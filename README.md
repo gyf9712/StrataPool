@@ -29,7 +29,7 @@ The code was written for an LSF cluster and expects the project at one root dire
 
 The repository contains code only. It contains no slides, no tile features, no model weights and no patient-level outputs. The data come from public sources, each under its own terms: TCGA (GDC), SurGen SR386, CPTAC (Imaging Data Commons and cBioPortal), NCT-CRC-HE and BCSS. The foundation models (UNI2-h, CONCH v1, CONCH v1.5, Virchow2, Prov-GigaPath, TITAN) are obtained from their authors under their own licences.
 
-Parts of the analysis code are not yet included, among them the RNA-guided transfer analysis and the pre-registered analysis protocols. They will be added with the publication.
+Parts of the analysis code are not yet included, among them the lung adenocarcinoma analyses, the RNA-guided transfer analysis and the pre-registered analysis protocols. They will be added with the publication.
 
 ## Citation
 
